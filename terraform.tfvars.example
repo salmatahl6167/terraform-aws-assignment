@@ -1,0 +1,3 @@
+instance1_name = "WebServer-1"
+instance2_name = "WebServer-2"
+db_password    = "REPLACE_WITH_YOUR_OWN_PASSWORD"
